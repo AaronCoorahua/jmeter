@@ -48,7 +48,11 @@ python bot/cli.py
 
 > Consulta todos los comandos del bot (CheckLatency, CheckAvailability, RenderGraph, Stats, CheckTrace) en [Bot.md](Bot.md).
 
-## 7. Generar carga con JMeter
+## 7. Generar carga con JMeter (Opcional)
+
+**Nota:** Los logs de pruebas de carga ya están incluidos en el repositorio (`logs/monitor.log`). Por lo tanto, no es necesario ejecutar JMeter para utilizar el bot y sus comandos de análisis. La siguiente sección se proporciona como referencia para ejecutar pruebas de carga adicionales.
+
+---
 
 La prueba de carga se corre con **Apache JMeter** (herramienta aparte, no se instala
 con `pip`). El plan está en [load_tests/test_plan.jmx](load_tests/test_plan.jmx):
